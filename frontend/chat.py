@@ -1,4 +1,5 @@
 import streamlit as st
+BACKEND_URL = st.secrets["BACKEND_URL"]
 import requests
 
 st.set_page_config(page_title="Agentic AWS Chatbot", layout="centered")
