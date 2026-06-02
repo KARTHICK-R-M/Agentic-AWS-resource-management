@@ -28,7 +28,7 @@ if user_input:
         with st.spinner("Thinking..."):
             try:
                 response = requests.post(
-                    "http://localhost:8000/chat",
+                    f"{BACKEND_URL}/chat",
                     json={
                         "message": user_input,
                         "history": st.session_state["messages"]
